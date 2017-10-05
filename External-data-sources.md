@@ -1,2 +1,2 @@
-### Welcome to the test wiki!
+### Links
 https://www.numbeo.com/crime/rankings_by_country.jsp?title=2015
